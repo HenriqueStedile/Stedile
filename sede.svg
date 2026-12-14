@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 390" fill="white" stroke="#091323" stroke-width="1.7" stroke-linejoin="round">
+<defs>
+<pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0L48 24M48 0L0 24" stroke="#bad9ff" stroke-width=".7"/></pattern>
+<g id="col"><path d="M0 0v92l15 7V7Z"/><path fill="#0876ff" d="M15 7l13-6v92l-13 6Z"/><path d="M5 13v72m5-69v72" stroke="#489aff"/></g>
+<g id="node"><path fill="#0876ff" d="M-10 0v7l10 5 10-5V0Z"/><path d="M-10 0l10-5 10 5-10 5Z"/></g>
+</defs>
+<path fill="url(#grid)" stroke="none" d="M0 110L260 0l260 110v160L260 390 0 260Z"/>
+<path fill="none" stroke="#006aff" stroke-width="2" d="M32 147l42 21v35l80 40M480 131l-53 26v40l-62 31M70 306l58-29 65 32v25l50 25M464 299l-52-26-54 27v27l-55 27"/>
+<use href="#node" x="32" y="147"/><use href="#node" x="480" y="131"/><use href="#node" x="70" y="306"/><use href="#node" x="464" y="299"/><use href="#node" x="243" y="359"/><use href="#node" x="303" y="354"/>
+<path fill="#091323" d="M77 236l187-94 189 94v13l-189 94-187-94Z"/>
+<path fill="#006aff" d="M77 228l187 94 189-94v12l-189 94-187-94Z"/>
+<path fill="#d8edff" d="M77 228l187-94 189 94-189 94Z"/>
+<path d="M98 218l166-83 169 83v10l-169 84-166-84Z"/>
+<path fill="#92caff" d="M98 218l166-83 169 83-169 84Z"/>
+<path d="M115 207l149-75 151 75v11l-151 75-149-75Z"/>
+<path d="M115 207l149-75 151 75-151 75Z" fill="#dcecfe"/>
+<path fill="#074798" d="M150 100v100l114 57 113-57V100Z"/>
+<path fill="#0b172c" d="M264 155v102l113-57V100Z"/>
+<use href="#col" x="126" y="107"/><use href="#col" x="166" y="127"/><use href="#col" x="206" y="147"/><use href="#col" x="246" y="167"/><use href="#col" x="286" y="147"/><use href="#col" x="326" y="127"/><use href="#col" x="366" y="107"/>
+<path d="M107 89v22l153 76 153-76V89Z"/>
+<path fill="#006aff" d="M260 165v22l153-76V89Z"/>
+<path fill="#acd7ff" d="M107 89l153-38 153 38-153 76Z"/>
+<path fill="#006aff" d="M107 89l76-30 154-2 76 32-153 76Z"/>
+<path fill="#3b99ff" d="M183 51l153-38 77 76-153 76Z"/>
+<path d="M107 89l76-38 77 114Z"/>
+<path fill="#006aff" d="M130 90l53-26 53 79Z"/>
+<path d="M107 99l153 76 153-76" fill="none"/>
+<g stroke="#006aff" stroke-dasharray="4 5"><path d="M107 83V32M413 82V29M260 323v49"/></g>
+<path d="M48 73h16m-8-8v16m397 142h16m-8-8v16M132 343h16m-8-8v16"/>
+</svg>
+
+
