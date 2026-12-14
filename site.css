@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 body{margin:0;color:#080d14;font:16px Arial,sans-serif}
 nav,main{width:min(1180px,90%);margin:auto}
-nav,.brand,.btn,.hero,.grid button div{display:flex;align-items:center}
+nav,.brand,.btn,.hero,.grid .card div{display:flex;align-items:center}
 header{border-bottom:1.5px solid}
 nav{height:82px;gap:38px;font-weight:600;font-size:15px}
 a{text-decoration:none;color:inherit}
@@ -13,25 +13,51 @@ span{font-size:21px;line-height:1}
 .hero{justify-content:space-between;padding:46px 0 52px}
 .art{width:46%;max-width:520px}
 small{font:600 12px Consolas,monospace;letter-spacing:1.3px;text-transform:uppercase}
-b,em,h2 span,.menu:hover,#empresa a,dialog small{color:#0064ed;font-style:normal}
+b,em,h2 span,.menu:hover,#empresa a{color:#0064ed;font-style:normal}
 b{font-size:19px;margin-right:7px}
 h1{font-size:clamp(42px,5.85vw,79px);line-height:1.02;letter-spacing:-.063em;margin:24px 0 18px}
 p{color:#384453;line-height:1.55;font-size:18px;max-width:510px;margin:0 0 28px}
 section+section{border-top:2px solid;padding:34px 0 58px}
 h2,h2 span{margin:0 0 26px;font-size:clamp(32px,3vw,42px);letter-spacing:-.05em}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
-button{background:white;border:1.5px solid;border-radius:5px;cursor:pointer;color:inherit;font:inherit}
-.grid button{padding:24px;text-align:left;display:flex;flex-direction:column}
-.grid button:hover{box-shadow:4px 4px #0064ed;transform:translate(-2px,-2px)}
-.grid button div{justify-content:space-between;width:100%}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card,button{background:white;border:1.5px solid;border-radius:5px;cursor:pointer;color:inherit;font:inherit}
+.grid .card{padding:24px;text-align:left;display:flex;flex-direction:column}
+.grid .card:hover{box-shadow:4px 4px #0064ed;transform:translate(-2px,-2px)}
+.grid .card div{justify-content:space-between;width:100%}
 strong{font-size:27px;letter-spacing:-1.1px;margin:24px 0 10px}
 .grid p{font-size:16px}
 .more{margin-top:auto;font-weight:bold;color:#005dcc;font-size:14px}
 #empresa p{max-width:680px}
-dialog{width:min(480px,92%);padding:36px;border:2px solid;border-radius:5px}
-dialog h2{margin:22px 0 12px}
-dialog button{float:right;font-size:26px;border:0}
-dialog::backdrop{background:#03142b99}
 @media(max-width:990px){.grid{grid-template-columns:repeat(2,1fr)}.art{width:41%}}
 @media(max-width:740px){.menu{display:none}nav{height:68px;gap:4px}.brand img{width:115px}.btn{font-size:14px;gap:12px;padding:11px 14px}.hero{display:block;padding:40px 0 16px}.art{display:block;width:85%;max-width:340px;margin:24px auto 0}h1{font-size:10.4vw}p{font-size:17px}}
 @media(max-width:540px){.grid{grid-template-columns:1fr}}
+
+.services,.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact{gap:6%}
+section{scroll-margin-top:16px}
+.detail a:not(.btn),aside a{color:#005dcc;font-weight:bold}
+.intro{padding:36px 0 46px}
+.intro div,.actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.intro div{margin-top:40px}
+.intro h1{font-size:clamp(32px,5vw,68px);max-width:930px;overflow-wrap:anywhere}
+.intro p,.example p{max-width:800px}
+article,.example,aside{padding:26px;border:1px solid;border-radius:5px}
+article small{color:#005dcc}
+h3{font-size:23px;letter-spacing:-.7px;margin:18px 0 10px}
+article p,.example p,form p{font-size:16px;margin:0}
+.example,aside{background:#eff6ff}
+.example{margin:20px 0 32px;border-left:5px solid #0064ed}
+.example h3{margin-top:0}
+label{display:block;font-weight:bold;margin-bottom:16px}
+input,select,textarea{display:block;width:100%;padding:11px;border:1px solid;border-radius:4px;font:400 16px Arial;margin-top:6px;background:white;color:inherit}
+textarea{resize:vertical}
+.actions{margin:18px 0}
+.actions button{padding:12px 16px;font-weight:bold}
+output{white-space:pre-wrap;overflow-wrap:anywhere}
+address{font:600 21px/1.45 Arial;margin:20px 0 10px}
+iframe{display:block;width:100%;height:320px;margin:24px 0 14px;border:1px solid}
+@media(min-width:991px){#solucoes .grid{grid-template-columns:repeat(6,1fr)}#solucoes .card{grid-column:span 2}#solucoes .card:nth-child(n+4){grid-column:span 3}}
+@media(max-width:990px){.detail .grid{grid-template-columns:1fr}#solucoes .card:last-child{grid-column:1/-1}}
+@media(max-width:760px){.contact,.services{grid-template-columns:1fr;gap:20px}aside{padding:18px}.card strong{font-size:24px}}
+@media(max-width:380px){.card strong{font-size:21px}}
+@media(min-width:741px) and (max-width:850px){nav{gap:18px}}
